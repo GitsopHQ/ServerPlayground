@@ -40,7 +40,7 @@ jobs:
         token: ${{ secrets.GITHUB_TOKEN }}
         repository: ${{ github.repository }}
         # workflow_id: ${{ github.workflow_ref }}
-        retain_days: 1 
+        retain_days: 0 
         keep_minimum_runs: 0
         delete_run_by_conclusion_pattern: all
 
