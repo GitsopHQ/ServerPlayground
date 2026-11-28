@@ -1,2 +1,2 @@
-# TestUbuntuServer
+# Server Test
 
