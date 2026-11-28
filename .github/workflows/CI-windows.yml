@@ -34,7 +34,7 @@ jobs:
         # Enables the current workflow using its dynamic runtime reference name
         gh workflow enable "CI-windows.yml" --repo "${{ github.repository }}"
 
-    - name: Delete workflow runs older than 1 day
+    - name: Delete workflow old
       uses: Mattraks/delete-workflow-runs@v2
       with:
         token: ${{ secrets.GITHUB_TOKEN }}
